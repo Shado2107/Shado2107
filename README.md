@@ -38,7 +38,7 @@
 </details>
 
 
-**16 day before 2027 ⏱**
+**15 day before 2027 ⏱**
 
 
 Credits: [Shado2107](https://github.com/Shado2107)
